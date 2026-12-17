@@ -5,7 +5,7 @@
 
 - 制作：西原 琉太
 - 解説つきの紹介動画：【YouTube の URL をここに】
-- 実プレイ動画：【YouTube の URL をここに】
+- 実プレイ動画：https://youtu.be/XvpqyAB1WV0
 - 資料（Google Sites）：【Google Sites の URL をここに】
 - 遊ぶには：右の **Releases**（https://github.com/melonlemon13/OnlyShooting_GitHub/releases/tag/v1.0）から、zip をダウンロードして展開し、`OnlyShooting.exe` を起動（Windows 10 / 11、x64）
 
