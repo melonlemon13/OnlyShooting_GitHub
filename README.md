@@ -4,7 +4,7 @@
 就職作品（志望方向：アプリケーションプログラマー）。
 
 - 制作：西原 琉太
-- 解説つきの紹介動画：【YouTube の URL をここに】
+- 作品概要動画（字幕つき）：https://youtu.be/7adl0HLlf6g
 - 実プレイ動画：https://youtu.be/nA5rcQilxGc
 - 資料（Google Sites）：【Google Sites の URL をここに】
 - 遊ぶには：右の **Releases**（https://github.com/melonlemon13/OnlyShooting_GitHub/releases/tag/v1.0）から、zip をダウンロードして展開し、`OnlyShooting.exe` を起動（Windows 10 / 11、x64）
