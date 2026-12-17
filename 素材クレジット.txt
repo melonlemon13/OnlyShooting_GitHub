@@ -1,0 +1,100 @@
+素材・ライブラリのクレジット（OT3A No8 用の下書き。Google Sites と GitHub の README に載せる元）
+作品：Only Shooting（制作：西原 琉太）
+
+※ 「【要確認】」は、私（下書き）が確認できていない所です。載せる前に、あなたか先生に確認してください。
+※ 出どころの記録は、プロジェクトの「素材元.txt」と、11/18 の「権利の整理メモ」です。
+※ 授業のひな形コード（system/ など）の扱いは、先生に確認してください。
+
+====================================================================
+【3Dモデル】
+====================================================================
+
+■ EoTech EXPS3-0 Holographic Weapon Sight Lowpoly
+  作者：valterjherson1
+  配布元：https://sketchfab.com/3d-models/eotech-exps3-0-holographic-weapon-sight-lowpoly-45e4fcdfb1b34756ab9e866564a12f66
+  ライセンス：CC Attribution（CC-BY）
+  使い方：スコープのモデルとして使用。加工：テクスチャは、ベースカラーに AO を焼き込んで縮小
+  （assets/model/viewmodel/scope/exps3_*）
+
+■ Low Poly | Holographic Sight
+  作者：VyrianStudios（https://sketchfab.com/vynatic）
+  配布元：https://sketchfab.com/3d-models/low-poly-holographic-sight-03c6cfba0c13448faef5a7149bf7be86
+  ライセンス：CC-BY-4.0（http://creativecommons.org/licenses/by/4.0/）
+  使い方：アサルトライフルのホロサイトとして使用
+  加工：部品ごとの組み立て位置を適用して、1 つの OBJ（Holo_baked.obj）にまとめた。元のモデルはテクスチャ画像が無く材質の色だけなので、その色をマテリアル（Holo_baked.mtl）に設定した
+  指定のクレジット文：
+  This work is based on "Low Poly | Holographic Sight" (https://sketchfab.com/3d-models/low-poly-holographic-sight-03c6cfba0c13448faef5a7149bf7be86) by VyrianStudios (https://sketchfab.com/vynatic) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+■ RetroWeaponPack_V1（作者：kuptchi）
+  配布元：https://kuptchi.itch.io/f （「PSX-Weapons Assets [Free Pack]」）
+  【要確認】配布元の情報は検索結果によるもので、ページ自体は未確認
+  ライセンス：個人・商用ともに利用可、クレジット表記は不要（作者は表記を歓迎）
+  使い方：腕のモデルとモーション、ピストルとライフルのモデル、弾のモデル（Projectiles.fbx）、マガジンのモデル
+  加工：読み込みを速くするため、アニメーションのキーを間引いた版（*_light.fbx）を使用。動きは元と同じ（回転の差は 0.09 度以内）
+
+■ Y Bot とアニメーション（待機・横歩き・被弾・倒れる）
+  配布元：Mixamo（Adobe）https://www.mixamo.com
+  ライセンス：ロイヤリティフリー。個人・商用・非営利のプロジェクトで使用可（Adobe 公式 FAQ）
+  使い方：Bot（敵）のモデルとモーション。加工なし（動きの一部分だけを再生している）
+  【要確認】最新の規約と、クレジット表記の要否。素材ファイル単体の再配布は不可（Adobe の案内）
+
+■ 的（range_target）・弾道の画像（tracer_*）・訓練場の壁／床／距離の数字（range_*）
+  自作（Python で形と画像を書き出して作成）。外部の素材は使っていない
+  的は、Apex Legends の射撃訓練場の的の見た目を手本にした（ゲームのデータやロゴは使っていない）
+
+====================================================================
+【テクスチャ・画像】
+====================================================================
+
+■ Kenney "Particle Pack"
+  配布元：https://kenney.nl/assets/particle-pack
+  ライセンス：CC0
+  使い方：マズルフラッシュ（muzzle_flash_1〜3）、タイトル画面の硝煙、着弾の火花・煙、弾痕
+
+■ Poly Haven（https://polyhaven.com/）
+  ライセンス：CC0（クレジット不要）
+  ・"Dense Sand" by Dimitrios Savva（https://polyhaven.com/a/dense_sand）
+  ・"Cliff Side" by James Ray Cock, Jenelle van Heerden, Dario Barresi（https://polyhaven.com/a/cliff_side）
+  ・"Qwantani Noon (Pure Sky)" by Greg Zaal, Jarod Guest（https://polyhaven.com/a/qwantani_noon_puresky）
+  使い方：ステージの床・壁・空の画像（2K のまま使用）
+
+====================================================================
+【音】
+====================================================================
+
+■ Pixabay（Pixabay コンテンツライセンス。商用利用可・クレジット不要）
+  ・ピストルの発射音（universfield-pistol-shot-278821.wav）
+  ・リロード音（melbeebelbee-gun-full-reload-384507.wav）
+  ・命中音 "Punch impact hit" と "Hammer steel impact"（Universfield。先頭の無音と末尾を削って短縮）
+  【要確認】作者名・曲名は、ファイル名からの推定。個別ページの URL を調べて置き換える
+  【要確認】素材単体の再配布は不可とされるので、wav を含めて公開する場合は、学内・企業の限定公開でも、念のため確認
+
+■ 効果音ラボ（https://soundeffect-lab.info/）
+  「打撃1」（Bot の撃破音）
+  ライセンス：商用利用は無料。クレジット・報告は不要。アプリへの組み込みは可
+  【要確認】素材そのもの（wav）の再配布は禁止。assets/sound/打撃1.wav を含んだままリポジトリを共有してよいか。心配なら、ゲーム内の音を別の音に替えるか、リポジトリから外して、README に入手先だけを書く
+
+====================================================================
+【フォント】
+====================================================================
+
+■ Noto Sans JP（Black・Bold・Medium）
+  ライセンス：SIL Open Font License 1.1（assets/font/OFL.txt）
+  使い方：タイトル・ポーズなどのメニューとダメージ数字の文字
+  【要確認】入手元（Google Fonts とみられる）
+
+====================================================================
+【ライブラリ】（ライセンスは私の知識。全文は各配布元で確認して、必要なら同梱する）
+====================================================================
+
+■ Dear ImGui（system/imgui/、1.91.0 WIP）…… MIT。https://github.com/ocornut/imgui
+■ ImGuizmo（system/imgui/ImGuizmo.*）…… MIT。https://github.com/CedricGuillemet/ImGuizmo
+■ DirectX Tool Kit（DirectXTK）…… MIT。https://github.com/microsoft/DirectXTK
+■ Open Asset Import Library（Assimp）…… BSD 3-Clause。https://github.com/assimp/assimp
+  ビルドに使う版：Debug は 5.2.5、Release は 6.0.2
+■ stb_image v2.27（system/stb_image.h）…… パブリックドメイン。http://nothings.org/stb
+
+====================================================================
+【生成AI の利用】
+====================================================================
+Claude（Anthropic）を使用：素材探し・作成、コーディング

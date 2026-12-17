@@ -1,0 +1,11 @@
+Model Information:
+* title:	Low Poly | Holographic Sight
+* source:	https://sketchfab.com/3d-models/low-poly-holographic-sight-03c6cfba0c13448faef5a7149bf7be86
+* author:	VyrianStudios (https://sketchfab.com/vynatic)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Low Poly | Holographic Sight" (https://sketchfab.com/3d-models/low-poly-holographic-sight-03c6cfba0c13448faef5a7149bf7be86) by VyrianStudios (https://sketchfab.com/vynatic) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

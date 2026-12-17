@@ -1,0 +1,24 @@
+newmtl Lens
+Kd 1.0000 1.0000 1.0000
+Ka 0.0 0.0 0.0
+Ks 0.0 0.0 0.0
+d 1.0
+
+newmtl Holo_Gray
+Kd 0.5500 0.5500 0.5500
+Ka 0.0 0.0 0.0
+Ks 0.0 0.0 0.0
+d 1.0
+
+newmtl Holo_DarkGray
+Kd 0.3000 0.3000 0.3000
+Ka 0.0 0.0 0.0
+Ks 0.0 0.0 0.0
+d 1.0
+
+newmtl Holo_LightGray
+Kd 0.8000 0.8000 0.8000
+Ka 0.0 0.0 0.0
+Ks 0.0 0.0 0.0
+d 1.0
+

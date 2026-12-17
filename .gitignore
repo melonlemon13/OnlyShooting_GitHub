@@ -1,0 +1,18 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+# ビルドの出力
+x64/
+Debug/
+Release/
+Submission/
+*.pdb
+*.obj
+*.ilk
+# 実行時に作られる記録
+imgui.ini
+challenge_best.ini
+
+# assets 内の .obj（的・ホロサイトのモデル）は、ゲームに必要なので入れる
+!assets/**/*.obj

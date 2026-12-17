@@ -1,0 +1,7 @@
+# 訓練場の的（自作）
+newmtl Frame
+Kd 1 1 1
+
+newmtl Face
+Kd 1 1 1
+map_Kd face_blue.png
