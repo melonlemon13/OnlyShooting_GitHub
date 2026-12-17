@@ -6,7 +6,7 @@
 - 制作：西原 琉太
 - 作品概要動画（字幕つき）：https://youtu.be/7adl0HLlf6g
 - 実プレイ動画：https://youtu.be/nA5rcQilxGc
-- 資料（Google Sites）：【Google Sites の URL をここに】
+- 資料（Google Sites）：https://sites.google.com/view/only-shooting
 - 遊ぶには：右の **Releases**（https://github.com/melonlemon13/OnlyShooting_GitHub/releases/tag/v1.0）から、zip をダウンロードして展開し、`OnlyShooting.exe` を起動（Windows 10 / 11、x64）
 
 > このリポジトリは公開されています（学校と、選考先の企業に見せるために公開しています）。
