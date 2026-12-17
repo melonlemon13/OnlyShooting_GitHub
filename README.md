@@ -7,9 +7,9 @@
 - 解説つきの紹介動画：【YouTube の URL をここに】
 - 実プレイ動画：【YouTube の URL をここに】
 - 資料（Google Sites）：【Google Sites の URL をここに】
-- 遊ぶには：右の **Releases** から、`OnlyShooting_実行環境.zip` をダウンロードして展開し、`OnlyShooting.exe` を起動（Windows 10 / 11、x64）
+- 遊ぶには：右の **Releases**（https://github.com/melonlemon13/OnlyShooting_GitHub/releases/tag/v1.0）から、zip をダウンロードして展開し、`OnlyShooting.exe` を起動（Windows 10 / 11、x64）
 
-> このリポジトリは非公開です（学校と、選考先の企業にだけ見せます）。
+> このリポジトリは公開されています（学校と、選考先の企業に見せるために公開しています）。
 > 他人が作った素材（Mixamo・RetroWeaponPack・効果音ラボ・Pixabay など）を含みます。素材そのものの再配布は禁止のものがあるので、**このリポジトリや素材を、ほかの人へ渡さないでください**。出どころとライセンスは「素材とライセンス」を見てください。
 
 ## 作品について
